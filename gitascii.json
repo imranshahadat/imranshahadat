@@ -11561,22 +11561,6 @@
       "zIndex": 4
     },
     {
-      "instanceId": "widget_1790366643764_4",
-      "widgetId": "footer",
-      "position": {
-        "x": 0,
-        "y": 578
-      },
-      "size": {
-        "width": 800,
-        "height": 50
-      },
-      "config": {},
-      "locked": true,
-      "visible": true,
-      "zIndex": 6
-    },
-    {
       "instanceId": "widget_1790366643764_5",
       "widgetId": "tech-stack",
       "position": {
@@ -11598,12 +11582,20 @@
           "prisma",
           "kubernetes",
           "aws",
-          "jenkins"
+          "jenkins",
+          "nginx",
+          "git",
+          "supabase",
+          "mongodb",
+          "sqlite",
+          "express",
+          "postman",
+          "apache"
         ],
         "theme": "dark",
-        "perLine": 4
+        "perLine": 8
       },
-      "locked": true,
+      "locked": false,
       "visible": true,
       "zIndex": 6
     },
@@ -11983,7 +11975,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797910464073_ggxfg",
-    "updatedAt": "2026-12-22T03:34:27.342Z"
+    "revision": "rev_1797911022462_67gl6",
+    "updatedAt": "2026-12-22T03:43:45.661Z"
   }
 }
