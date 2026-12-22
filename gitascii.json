@@ -11560,22 +11560,6 @@
       "zIndex": 4
     },
     {
-      "instanceId": "widget_1790366643764_4",
-      "widgetId": "footer",
-      "position": {
-        "x": 0,
-        "y": 578
-      },
-      "size": {
-        "width": 800,
-        "height": 50
-      },
-      "config": {},
-      "locked": true,
-      "visible": true,
-      "zIndex": 6
-    },
-    {
       "instanceId": "widget_1790366643764_5",
       "widgetId": "tech-stack",
       "position": {
@@ -11588,14 +11572,29 @@
       },
       "config": {
         "selectedTechs": [
+          "postgres",
+          "docker",
+          "redis",
           "py",
-          "js",
-          "ts"
+          "fastapi",
+          "nodejs",
+          "prisma",
+          "kubernetes",
+          "aws",
+          "jenkins",
+          "nginx",
+          "git",
+          "supabase",
+          "mongodb",
+          "sqlite",
+          "express",
+          "postman",
+          "apache"
         ],
         "theme": "dark",
-        "perLine": 4
+        "perLine": 8
       },
-      "locked": true,
+      "locked": false,
       "visible": true,
       "zIndex": 6
     },
